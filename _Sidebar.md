@@ -4,7 +4,7 @@
   * [[FAQ]]
 * API
 * Configuration
-  * [[Third Party Accounts]]
+  * [[Services]]
   * [[Rules]]
   * [[Android Notifications]]
   * [[iOS Notifications]]
