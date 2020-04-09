@@ -5,7 +5,7 @@
 * API
 * Configuration
   * [[Services]]
-  * [[Rules]]
+  * [[Rule Engine]]
   * [[Android Notifications]]
   * [[iOS Notifications]]
 * Use Cases
