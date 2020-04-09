@@ -1,11 +1,11 @@
-# Prerequisites
+## Prerequisites
 
-# Services Supported
+## Services Supported
 
-## GitHub
+### GitHub
 
-## Travis CI
+### Travis CI
 
-## Heroku
+### Heroku
 
-## ZEIT
+### ZEIT
