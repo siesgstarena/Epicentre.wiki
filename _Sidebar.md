@@ -6,8 +6,7 @@
 * Configuration
   * [[Services]]
   * [[Rule Engine]]
-  * [[Android Notifications]]
-  * [[iOS Notifications]]
+  * [[Notifications]]
 * Use Cases
   * [[Use Cases]]
   * [[Actual Users]]
