@@ -2,11 +2,9 @@
   * [[Getting Started]]
   * [[Installation]]
   * [[FAQ]]
+  * [[Use Cases]]
 * API
 * Configuration
   * [[Services]]
   * [[Rule Engine]]
   * [[Notifications]]
-* Use Cases
-  * [[Use Cases]]
-  * [[Actual Users]]
