@@ -9,5 +9,5 @@
   * [[Rule Engine]]
   * [[Notifications]]
 * Communication
-  * [[GitHub Issues]]
+  * [GitHub Issues](https://github.com/siesgstarena/Epicentre/issues)
   * [[Persons of Interest]]
