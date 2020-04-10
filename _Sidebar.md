@@ -8,5 +8,6 @@
   * [[Services]]
   * [[Rule Engine]]
   * [[Notifications]]
-* Contact
+* Communication
+  * [[GitHub Issues]]
   * [[Persons of Interest]]
